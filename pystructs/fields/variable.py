@@ -11,5 +11,7 @@ class VariableBytesField(BytesField, IVariable):
         self.related_field = related_field
 
     @property
+    @property
     def size(self):
+        """TODO: Implement this function"""
         return deepattr(self.parent, self.related_field)
