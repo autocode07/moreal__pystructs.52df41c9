@@ -40,4 +40,5 @@ class Field:
 
     @property
     def size(self) -> int:
+        """TODO: Implement this function"""
         return self.__size
