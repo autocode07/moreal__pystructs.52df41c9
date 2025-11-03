@@ -7,7 +7,9 @@ class IntField(BytesField):
         self.byteorder = byteorder
 
     def fetch(self) -> int:
-        return int.from_bytes(super().fetch(), self.byteorder)
+        """TODO: Implement this function"""
+        raw_bytes = super().fetch()
+        return int.from_bytes(raw_bytes, byteorder=self.byteorder)
 
 
 class Int32Field(IntField):
